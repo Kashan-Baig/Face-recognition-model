@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+numpy==1.26.4
+opencv-python
+pillow
+onnxruntime
+torch==2.2.2
+torchvision==0.17.2
+facenet-pytorch
